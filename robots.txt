@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://igorfsantos72-cmd.github.io/alpale-saude-ocupacional/sitemap.xml

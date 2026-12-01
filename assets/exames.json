@@ -1,0 +1,466 @@
+[
+  {
+    "nome": "2,5-hexanodiona, dosagem na urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Acetona - Urinário",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Delta Aminolevulinico - ALA-U - (URINA)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Hipúrico - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Mandelico - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Metil-Hipúrico - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Acido Transmuconico",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Transtransmuconico",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Tricloro Compostos",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Ácido Úrico",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Acuidade Visual",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Acuidade Visual e Ishihara",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "AHBS - Anticorpos contra antigeno superficie da Hepatite B (anti-HBs)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Arsênico - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Audiometria Tonal Ocupacional",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Audiometria Vocal",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Avaliação Cinesiológica",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Avaliação clinica (consulta)",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Avaliação Odontológica",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Avaliação Oftalmológica",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Avaliação Psicossocial",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "AVHC - Anticorpos Hepatite C",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Beta Hcg",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "BILIRRUBINAS",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Cádmio - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "CALCIO",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "CarboxiHemoglobina - Sangue",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Chumbo - Sérico",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Chumbo - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Cobre - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colesterol HDL",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "COLESTEROL LDL",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colesterol Total",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colesterol Total e Frações",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colesterol VLDL",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colinesterase Eritrocitária",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Colinesterase Plasmática",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Coprocultura",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Creatinina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Cromo - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Dosagem de Níquel",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Eletrocardiograma-ECG",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Eletroencefalograma-EEG",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "ELETROFORESE DE PROTEÍNAS",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Enquadramento de PCD",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Escala de Sonolência de Epworth (ESE)",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Espirometria",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Etanol (triagem)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Exame Clinico ocupacional (ASO)",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Fenol - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FERRITINA",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FERRO",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FLÚOR",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FOLÍCULO ESTIMULANTE, HORMÔNIO (FSH)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Fosfatase Alcalina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FOSFOLÍPIDIOS",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "FÓSFORO",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Gama GT",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Glicemia de Jejum",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Grupo sanguíneo + fator RH",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "HBs Ag (Antígeno Austrália)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "HEMOCULTURA",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hemoglobina Glicada",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hemograma Completo",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "HEMOSSEDIMENTAÇÃO (VHS)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hepatite A IGG",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hepatite A IGM",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hepatite B (HBe AG)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hepatite B/ Anti HBC",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Hepatite C / ANTI HC",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "HORMÔNIO LUTEINIZANTE (LH)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "ISHIHARA",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Lipidograma",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Machado Guerreiro",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "MAGNÉSIO",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Manganês Urinário",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Mercúrio - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Metanol - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Metil-etil-cetona - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Micológico de unha",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "N-metilformamida - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Niquel Urinario",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Orto-cresol (URINA)",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Parasitológico de Fezes - EPF",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Pesquisa de Plasmodium",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Potássio",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Prosgesterona",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Proteínas Total e Frações",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "PSA",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Raio X Coluna Lombo - Sacra",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "Reticulócitos",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "RX Coluna Cervical",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "RX Coluna Dorsal",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "RX Coluna Lombar",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "RX de Tórax",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "RX Tórax PA + Perfil",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "RX Tórax PA - OIT",
+    "categoria": "Imagem"
+  },
+  {
+    "nome": "Sangue Oculto nas Fezes",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Sódio",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "T4 Livre",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Tempo de atividade de Protombina - TAP",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Tempo de Tromboplastina - parcial ativada - TTPA",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Teste Ergométrico",
+    "categoria": "Complementares"
+  },
+  {
+    "nome": "Teste Romberg",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Testosterona total",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "TGO",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "TGP",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Toxicológico",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Triagem Vocal",
+    "categoria": "Clínicos e avaliações"
+  },
+  {
+    "nome": "Triclorocompostos totais - Urina",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Triglicerídeos",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "TSH",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Uréia",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Urina I",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "VDRL",
+    "categoria": "Laboratoriais"
+  },
+  {
+    "nome": "Zinco",
+    "categoria": "Laboratoriais"
+  }
+]
