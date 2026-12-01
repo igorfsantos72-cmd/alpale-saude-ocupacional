@@ -12,7 +12,7 @@
 .brand img{width:120px;height:auto;display:block}
 @media(max-width:700px){.brand img{width:100px}}
 
-.brand img{width:150px;height:auto;display:block}
-@media(max-width:700px){.brand img{width:124px}}
+.brand img{width:172px;height:auto;display:block}
+@media(max-width:700px){.brand img{width:130px}}
 .nav-wrap{min-height:130px}
 @media(max-width:700px){.nav-wrap{min-height:108px}}
